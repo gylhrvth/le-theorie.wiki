@@ -16,7 +16,7 @@
 
 # Programming & Software Engineering
 
-## Programming Fundamentals
+## [[Programming Fundamentals]]
 - Imperative/functional/OO paradigms, data structures, recursion.
 
 ## Advanced Programming Languages & Paradigms
