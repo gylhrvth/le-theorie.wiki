@@ -1,4 +1,4 @@
-## [Logic & Proof Techniques(/Mathematical-Foundations/Logic-Proof-Techniques)]
+## [[/Mathematical-Foundations/Logic & Proof Techniques]]
 - Propositional & predicate logic, proof methods (induction, contradiction, contrapositive), set theory basics.
 
 ## Discrete Mathematics
