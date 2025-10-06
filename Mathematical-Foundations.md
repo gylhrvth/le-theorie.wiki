@@ -1,7 +1,7 @@
 ## [[Logic & Proof Techniques]]
 - Propositional & predicate logic, proof methods (induction, contradiction, contrapositive), set theory basics.
 
-## Discrete Mathematics
+## [[Discrete Mathematics]]
 - Combinatorics, relations, functions, graphs, recurrence relations.
 
 ## Linear Algebra
